@@ -1,0 +1,3 @@
+push 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+push32 1
+push1 255

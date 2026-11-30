@@ -1,0 +1,5 @@
+#define %m(x) {
+ #bytes n: $x
+ push len(n)
+}
+%m(3)

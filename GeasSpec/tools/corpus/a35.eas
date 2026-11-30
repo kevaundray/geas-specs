@@ -1,0 +1,5 @@
+push @foo
+foo:
+#define %m {
+ foo:
+}

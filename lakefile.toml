@@ -1,0 +1,7 @@
+name = "geasspecs"
+defaultTargets = ["GeasSpec"]
+
+# Specification of the geas v0.3.3 language (source text -> EVM bytecode).
+[[lean_lib]]
+name = "GeasSpec"
+weakLeanArgs = ["-Dlinter.unusedVariables=false", "-Dlinter.unusedSimpArgs=false"]

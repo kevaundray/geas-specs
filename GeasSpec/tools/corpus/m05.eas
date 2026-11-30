@@ -1,0 +1,11 @@
+#define %p(x) {
+ push $x
+}
+#define %q(y) {
+ %p($y + 1)
+ %p(@here)
+ here:
+}
+%q(5)
+%q(@there)
+there:

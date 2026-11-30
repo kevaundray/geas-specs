@@ -1,0 +1,4 @@
+#define %M(a) {
+ push $a
+}
+%M()

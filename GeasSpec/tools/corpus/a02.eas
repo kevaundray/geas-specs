@@ -1,0 +1,7 @@
+push 0x00ff
+#bytes 0x00ff
+#bytes 0x0
+#bytes len(0x0)
+push len(0x0000ff)
+push intbits(-256)
+push abs(-300)

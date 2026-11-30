@@ -1,0 +1,2 @@
+push $param
+push $param * 2

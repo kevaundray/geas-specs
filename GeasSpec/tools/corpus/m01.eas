@@ -1,0 +1,5 @@
+#define %M {
+#include "inc.eas"
+}
+%M
+%M

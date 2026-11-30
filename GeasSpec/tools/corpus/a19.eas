@@ -1,0 +1,8 @@
+#define %m(a) {
+  push $a
+  l: jump @l
+}
+%m(1)
+%m(2)
+%m(@Glob)
+Glob:

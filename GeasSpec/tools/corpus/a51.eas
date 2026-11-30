@@ -1,0 +1,4 @@
+#define %m()() {
+push 1
+}
+%m

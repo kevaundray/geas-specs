@@ -1,0 +1,3 @@
+label: label2: push 1
+jump @label
+jump @label2

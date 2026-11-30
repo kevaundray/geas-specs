@@ -1,0 +1,4 @@
+#pragma target "frontier"
+push 0
+push 256
+push0

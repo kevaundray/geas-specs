@@ -1,0 +1,2 @@
+push "ab" + 1
+#bytes "ab" + 0

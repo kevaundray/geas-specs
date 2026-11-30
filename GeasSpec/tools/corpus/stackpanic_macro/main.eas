@@ -1,0 +1,5 @@
+#define %a {
+    jumpi @X
+}
+%a
+X:

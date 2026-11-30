@@ -1,0 +1,6 @@
+#define %m {
+  .L:
+  push @.L
+}
+%m
+%m

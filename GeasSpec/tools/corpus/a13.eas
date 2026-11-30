@@ -1,0 +1,5 @@
+#pragma target "amsterdam"
+dupn[17]
+swapn[0x6c]
+exchange[1,2]
+slotnum

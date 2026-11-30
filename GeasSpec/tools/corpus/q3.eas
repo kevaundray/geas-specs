@@ -1,0 +1,8 @@
+jump @LABEL
+%b()
+#define %a() {
+.LABEL: add
+}
+#define %b() {
+LABEL: mul
+}

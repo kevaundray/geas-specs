@@ -1,0 +1,4 @@
+#bytes x: 0x0102
+push len(x)
+push @x
+push x

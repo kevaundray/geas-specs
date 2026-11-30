@@ -1,0 +1,6 @@
+caller
+l:
+pop
+push 0
+jumpi @l
+stop

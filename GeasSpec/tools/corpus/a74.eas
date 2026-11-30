@@ -1,0 +1,7 @@
+#define %m {
+ %n
+}
+#define %n {
+ push 1
+}
+%m

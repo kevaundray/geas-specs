@@ -1,0 +1,3 @@
+#define f(a,b) = $a - $b
+push f(10, 3) * 2
+push f(1,2)+5

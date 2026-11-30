@@ -1,0 +1,5 @@
+#define %m {
+    push 1
+    l:
+    jumpi @l
+}

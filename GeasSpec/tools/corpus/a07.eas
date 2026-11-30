@@ -1,0 +1,6 @@
+label:
+  push @label
+  jumpi @label
+.d:
+  push @.d
+  push @d

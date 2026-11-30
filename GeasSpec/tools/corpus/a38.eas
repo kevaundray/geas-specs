@@ -1,0 +1,3 @@
+push .len("abc")
+#define len(x) = 7
+push len(1)

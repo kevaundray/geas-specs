@@ -1,0 +1,5 @@
+push 1 ; c
+
+
+; only comment
+  push 2 push 3 add
